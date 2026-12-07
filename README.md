@@ -63,9 +63,6 @@ It helps analyse cyberattacks, threat types, attack locations and security incid
 - Dashboard Screenshot
 - Project Logo
 
-⚠️ Note
-
-This project uses simulated practice data and does not represent actual cybersecurity incidents.
 
 👩‍💻 Created By
 
